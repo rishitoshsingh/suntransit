@@ -387,6 +387,229 @@
                 margin-bottom: 0.5rem;
             }
         }
+
+        .note {
+            font-size: 0.95rem;
+            color: var(--muted);
+        }
+        .timeline {
+            list-style: none;
+            padding: 0;
+            margin-bottom: 2rem;
+            border-left: 2px solid var(--border);
+        }
+        .timeline li {
+            position: relative;
+            display: grid;
+            grid-template-columns: 6.5rem 1fr;
+            gap: 1rem;
+            padding: 0 0 0.9rem 1.25rem;
+        }
+        .timeline li + li {
+            margin-top: 0;
+        }
+        .timeline li::before {
+            content: "";
+            position: absolute;
+            left: -7px;
+            top: 0.45em;
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: var(--bg);
+            border: 2px solid var(--accent);
+        }
+        .timeline .when {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.06em;
+            text-transform: uppercase;
+            color: var(--muted);
+            padding-top: 0.15em;
+        }
+        .measures {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 0.9rem 2rem;
+            margin: 1rem 0;
+        }
+        .measures dt {
+            font-weight: 600;
+            color: var(--ink-strong);
+        }
+        .measures dd {
+            margin: 0;
+            font-size: 0.98rem;
+            color: var(--muted);
+        }
+        .arch-scroll,
+        .table-scroll {
+            overflow-x: auto;
+        }
+        .arch {
+            margin: 1.5rem 0;
+        }
+        section > figure,
+        .timeline + figure {
+            margin-top: 1.5rem;
+        }
+        .arch svg {
+            display: block;
+            width: 100%;
+            min-width: 720px;
+            height: auto;
+            font-family: var(--font-body);
+        }
+        .arch .node rect {
+            fill: var(--panel);
+            stroke: var(--ink-strong);
+            stroke-opacity: 0.35;
+            stroke-width: 1.2;
+        }
+        .arch .node.bus rect {
+            fill: color-mix(in srgb, var(--accent) 10%, var(--panel));
+            stroke: var(--accent);
+            stroke-opacity: 0.8;
+        }
+        .arch .node.hot rect {
+            fill: var(--accent);
+            stroke: var(--accent);
+            stroke-opacity: 1;
+        }
+        .arch .node text {
+            fill: var(--ink-strong);
+            font-size: 14px;
+            font-weight: 600;
+            text-anchor: middle;
+        }
+        .arch .node text.sub {
+            fill: var(--muted);
+            font-size: 11.5px;
+            font-weight: 400;
+        }
+        .arch .node.hot text,
+        .arch .node.hot text.sub {
+            fill: var(--bg);
+        }
+        .arch .group {
+            fill: none;
+            stroke: var(--border);
+            stroke-width: 1.2;
+            stroke-dasharray: 4 4;
+        }
+        .arch .edges path {
+            fill: none;
+            stroke: var(--muted);
+            stroke-width: 1.5;
+            marker-end: url(#ah);
+        }
+        .arch .edges path.dashed {
+            stroke-dasharray: 4 4;
+        }
+        .arch .ah {
+            fill: var(--muted);
+        }
+        .arch .edge-labels text {
+            fill: var(--muted);
+            font-size: 11.5px;
+            font-style: italic;
+        }
+        .video video {
+            position: absolute;
+            inset: 0;
+            width: 100%;
+            height: 100%;
+        }
+        #agentic .pairs {
+            margin-top: 2rem;
+        }
+        #agentic .note,
+        #measures .note {
+            margin-top: 1.25rem;
+        }
+        .table-scroll {
+            margin: 1.5rem 0;
+        }
+        .scores {
+            width: 100%;
+            min-width: 560px;
+            border-collapse: collapse;
+            font-size: 0.95rem;
+            font-variant-numeric: tabular-nums;
+        }
+        .scores caption {
+            text-align: left;
+            font-size: 0.9rem;
+            color: var(--muted);
+            padding-bottom: 0.6rem;
+        }
+        .scores th,
+        .scores td {
+            padding: 0.6rem 0.6rem;
+            border-bottom: 1px solid var(--border);
+            text-align: left;
+            vertical-align: middle;
+        }
+        .scores thead th {
+            font-size: 0.8rem;
+            font-weight: 600;
+            color: var(--muted);
+            line-height: 1.25;
+            vertical-align: bottom;
+        }
+        .scores thead small {
+            font-weight: 400;
+            font-style: italic;
+        }
+        .scores tbody th {
+            font-weight: 600;
+            color: var(--ink-strong);
+            white-space: nowrap;
+        }
+        .scores .num {
+            text-align: right;
+            white-space: nowrap;
+        }
+        .scores .bar {
+            display: inline-block;
+            vertical-align: middle;
+            width: calc(var(--v) * 0.6px);
+            height: 8px;
+            margin-right: 0.5rem;
+            border-radius: 2px;
+            background: var(--muted);
+            opacity: 0.45;
+        }
+        .scores .shipped th,
+        .scores .shipped td {
+            background: color-mix(in srgb, var(--accent) 9%, transparent);
+        }
+        .scores .shipped .bar {
+            background: var(--accent);
+            opacity: 1;
+        }
+        .tag {
+            display: inline-block;
+            margin-left: 0.4rem;
+            padding: 0.1rem 0.45rem;
+            border-radius: 999px;
+            font-size: 0.7rem;
+            font-weight: 600;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+            color: var(--bg);
+            background: var(--accent);
+            vertical-align: 0.1em;
+        }
+        @media (max-width: 700px) {
+            .measures {
+                grid-template-columns: 1fr;
+            }
+            .timeline li {
+                grid-template-columns: 1fr;
+                gap: 0.1rem;
+            }
+        }
     </style>
 </head>
 
@@ -442,10 +665,10 @@
             <div>
             <h1><img src="assets/logo.png" alt="" />SunTransit</h1>
             <p class="tagline">
-                Real-time transit tracking that turns GTFS-Realtime feeds into live vehicle positions, stop-level
-                delays, predicted ETAs, and a historical dataset of how every trip actually ran.
+                Real-time transit tracking for 85 US agencies: live vehicle positions, stop-level delays, predicted
+                ETAs, weekly reliability reports, and an agentic dashboard you can ask questions in plain words.
             </p>
-            <p class="meta">Valley Metro (Phoenix) · MBTA (Boston)</p>
+            <p class="meta">85 agencies · 49 cities · 17 states · live since Jul 2025</p>
             <nav class="links">
                 <a href="https://suntransit.live/" target="_blank" rel="noreferrer">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
@@ -472,20 +695,20 @@
         <section>
             <dl class="facts">
                 <div>
-                    <dt>2</dt>
-                    <dd>transit agencies integrated</dd>
+                    <dt>85</dt>
+                    <dd>transit agencies, in 49 cities across 17 states</dd>
                 </div>
                 <div>
-                    <dt>13M–34.6M</dt>
-                    <dd>vehicle-location messages processed per day</dd>
+                    <dt>~12,500</dt>
+                    <dd>buses tracked live at once</dd>
                 </div>
                 <div>
-                    <dt>Stop-level</dt>
-                    <dd>delays: actual arrivals vs. scheduled trips</dd>
+                    <dt>5.1M</dt>
+                    <dd>stop arrivals measured in a week</dd>
                 </div>
                 <div>
-                    <dt>Historical</dt>
-                    <dd>trip records kept for later analysis</dd>
+                    <dt>1.5M</dt>
+                    <dd>vehicle positions an hour at peak</dd>
                 </div>
             </dl>
         </section>
@@ -493,69 +716,188 @@
         <section>
             <h2>Why</h2>
             <p>
-                Riders usually get fragments: a static route plan, an ETA, or a map that doesn't say whether the system
-                is running well. SunTransit combines live location feeds with schedule-aware delay computation, so you
-                can see where buses and trains are right now and how reliable they've been at each stop, trip and
-                agency.
+                SunTransit started as a tool for urban planners in Phoenix. Valley Metro publishes live bus
+                positions and a timetable, so you could see where a bus was. Nothing kept the history, though, so
+                nobody could answer the planner's question: which stops run late, and when?
             </p>
-            <ul>
-                <li>Track buses and trains on a live map.</li>
-                <li>See whether each vehicle is on time or late at each stop.</li>
-                <li>Keep historical records for deeper analysis.</li>
-                <li>Useful to agencies, developers and urban mobility research.</li>
-            </ul>
+            <p>
+                The idea was to compare every arrival with the timetable as it happens and keep the result. That
+                gives delay for each stop, route and hour of the day, on a map a planner can read without writing
+                a query.
+            </p>
         </section>
 
-        <section>
-            <h2>Coverage</h2>
-            <dl class="pairs">
-                <dt>Valley Metro</dt>
-                <dd>Phoenix, Arizona</dd>
-                <dt>MBTA</dt>
-                <dd>Boston, Massachusetts</dd>
-                <dt>Deployment</dt>
-                <dd>Cloud-ready, currently run locally to keep costs down</dd>
-                <dt>For</dt>
-                <dd>Riders, transit operators, urban planners, mobility researchers</dd>
+        <section id="history">
+            <h2>How it grew</h2>
+            <ol class="timeline">
+                <li>
+                    <span class="when">Jul 2025</span>
+                    <div><strong>Phoenix proof of concept.</strong> The Valley Metro feed goes into Kafka, and Spark
+                        computes the delay at each stop.</div>
+                </li>
+                <li>
+                    <span class="when">2025–26</span>
+                    <div><strong>v1: three agencies.</strong> Phoenix, Boston and Flagstaff, with Parquet on S3,
+                        Postgres, a live map, a delay heatmap and hour-of-day profiles.</div>
+                </li>
+                <li>
+                    <span class="when">May 2026</span>
+                    <div><strong>ETA predictions.</strong> A LightGBM model on SageMaker predicts the delay up to 15
+                        stops ahead.</div>
+                </li>
+                <li>
+                    <span class="when">Dec 2026</span>
+                    <div><strong>v2 in production.</strong> 85 agencies, a data lake rebuilt every hour, and public
+                        weekly reliability reports. Live at suntransit.live since Dec 15, 2026.</div>
+                </li>
+                <li>
+                    <span class="when">Dec 2026</span>
+                    <div><strong>Agentic dashboard (beta).</strong> Ask a question in plain words and get a window
+                        and a map built for it.</div>
+                </li>
+            </ol>
+            <figure>
+                <img src="screenshot-stop-delay.png" alt="v1 map of Phoenix showing delay by stop and by H3 hexagon" loading="lazy" />
+                <figcaption><strong>Where it started (v1).</strong> Phoenix delay by stop and by H3 hexagon, so one
+                    bad stop doesn't hide the pattern of an area.</figcaption>
+            </figure>
+        </section>
+
+        <section id="measures">
+            <h2>What it measures</h2>
+            <p>Every bus position from every feed is matched to its trip and stop. From that, SunTransit measures:</p>
+            <dl class="measures">
+                <div><dt>On time and delay</dt><dd>Each arrival against the timetable</dd></div>
+                <div><dt>Extra wait</dt><dd>How much longer riders wait than the timetable implies</dd></div>
+                <div><dt>Trips run</dt><dd>Scheduled trips that actually ran</dd></div>
+                <div><dt>Bunching</dt><dd>Two buses of a route running together</dd></div>
+                <div><dt>Detours</dt><dd>Buses off their route, and the stops they skipped</dd></div>
+                <div><dt>Speed</dt><dd>Stop-to-stop speed and travel time, by hour</dd></div>
+                <div><dt>Feed health</dt><dd>Uptime, stale data, and trips that match the schedule</dd></div>
+                <div><dt>Fleet</dt><dd>Vehicles out, in service, and kilometres run</dd></div>
             </dl>
+            <p class="note">
+                An arrival counts as on time from 1 minute early to 5 minutes late. Some agencies' feeds never report
+                a stop, only GPS; there, arrivals are inferred from the GPS track and flagged as estimates.
+            </p>
         </section>
 
         <section id="architecture">
             <h2>Architecture</h2>
             <p>
-                The pipeline polls agency feeds, joins live observations with the schedule, and computes delay at each
-                stop. Two goals: keep the live view fast, and keep a clean dataset for analysis later.
+                One Kafka stream feeds two paths. The live path keeps the current state of every vehicle in Redis
+                for the map. The batch path turns the same events into a data lake every hour and into daily tables
+                for the dashboards, the weekly reports and the agent.
             </p>
-            <ul>
-                <li>Ingest live agency feeds on a recurring schedule.</li>
-                <li>Join real-time observations with schedule data.</li>
-                <li>Compute arrival delay at the stop and trip level.</li>
-                <li>Store processed events for the dashboard and long-term analysis.</li>
-            </ul>
-            <figure style="margin-top: 1.5rem;">
-                <img class="diagram" src="dataflow.svg" alt="SunTransit dataflow diagram" />
-                <figcaption>Feeds come in, become schedule-aware events, and feed both the live view and the
-                    historical dataset.</figcaption>
+            <figure class="arch">
+                <div class="arch-scroll">
+                    <svg viewBox="0 0 900 672" role="img" aria-labelledby="arch-title">
+                        <title id="arch-title">SunTransit v2 dataflow: feeds through Kafka and the enricher into a live path (Redis) and a batch path (Spark, DuckDB, Postgres), served by FastAPI</title>
+                        <defs>
+                            <marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+                                <path d="M0 0 L10 5 L0 10 z" class="ah" />
+                            </marker>
+                        </defs>
+                        <g class="edges">
+                            <path d="M160 72 H198" />
+                            <path d="M340 72 H378" />
+                            <path d="M520 72 H558" />
+                            <path d="M700 72 H738" />
+                            <path d="M630 150 V106" />
+                            <path d="M810 104 V228" />
+                            <path d="M880 72 H893 V392 H882" />
+                            <path d="M740 262 H702" />
+                            <path d="M560 262 H162" />
+                            <path d="M740 392 H702" />
+                            <path d="M560 392 H522" />
+                            <path d="M380 392 H342" />
+                            <path d="M200 392 H162" />
+                            <path d="M650 424 V474" />
+                            <path d="M590 424 V450 H450 V474" />
+                            <path d="M380 508 H162" />
+                            <path d="M90 540 V588" />
+                            <path d="M160 618 H188" />
+                            <path class="dashed" d="M810 476 V426" />
+                        </g>
+                        <g class="edge-labels">
+                            <text x="638" y="132">lookups</text>
+                            <text x="818" y="170">live</text>
+                            <text x="360" y="254" text-anchor="middle">positions · arrivals · bunching</text>
+                            <text x="658" y="456">archive</text>
+                            <text x="458" y="446" text-anchor="end">monthly retrain</text>
+                            <text x="270" y="500" text-anchor="middle">ETA, 1–15 stops ahead</text>
+                            <text x="818" y="456">schedules</text>
+                        </g>
+                        <g class="node"><rect x="20" y="40" width="140" height="64" rx="8" /><text x="90" y="66">85 agency feeds</text><text class="sub" x="90" y="86">GTFS-RT, every 10 s</text></g>
+                        <g class="node"><rect x="200" y="40" width="140" height="64" rx="8" /><text x="270" y="66">Producer</text><text class="sub" x="270" y="86">Python poller</text></g>
+                        <g class="node bus"><rect x="380" y="40" width="140" height="64" rx="8" /><text x="450" y="66">Kafka</text><text class="sub" x="450" y="86">vehicle_positions</text></g>
+                        <g class="node"><rect x="560" y="40" width="140" height="64" rx="8" /><text x="630" y="66">Enricher ×4</text><text class="sub" x="630" y="86">trip, stop, arrival</text></g>
+                        <g class="node bus"><rect x="740" y="40" width="140" height="64" rx="8" /><text x="810" y="66">Kafka</text><text class="sub" x="810" y="86">enriched · stop_events</text></g>
+                        <g class="node"><rect x="560" y="150" width="140" height="48" rx="8" /><text x="630" y="170">Static GTFS</text><text class="sub" x="630" y="188">trip-stop store</text></g>
+                        <g class="node"><rect x="740" y="230" width="140" height="64" rx="8" /><text x="810" y="256">Live sink</text><text class="sub" x="810" y="276">headways, bunching</text></g>
+                        <g class="node"><rect x="560" y="230" width="140" height="64" rx="8" /><text x="630" y="256">Redis</text><text class="sub" x="630" y="276">live state</text></g>
+                        <g class="node"><rect x="740" y="360" width="140" height="64" rx="8" /><text x="810" y="386">Spark, hourly</text><text class="sub" x="810" y="406">bronze + silver</text></g>
+                        <g class="node"><rect x="560" y="360" width="140" height="64" rx="8" /><text x="630" y="386">Parquet lake</text><text class="sub" x="630" y="406">every message kept</text></g>
+                        <g class="node"><rect x="380" y="360" width="140" height="64" rx="8" /><text x="450" y="386">DuckDB, daily</text><text class="sub" x="450" y="406">gold tables</text></g>
+                        <g class="node"><rect x="200" y="360" width="140" height="64" rx="8" /><text x="270" y="386">Postgres</text><text class="sub" x="270" y="406">daily aggregates</text></g>
+                        <g class="node"><rect x="20" y="230" width="140" height="310" rx="8" /><text x="90" y="372">FastAPI</text><text class="sub" x="90" y="392">one backend for map,</text><text class="sub" x="90" y="408">reports and agent</text></g>
+                        <g class="node"><rect x="380" y="476" width="140" height="64" rx="8" /><text x="450" y="502">SageMaker</text><text class="sub" x="450" y="522">LightGBM, serverless</text></g>
+                        <g class="node"><rect x="560" y="476" width="140" height="64" rx="8" /><text x="630" y="502">S3</text><text class="sub" x="630" y="522">lake archive</text></g>
+                        <g class="node"><rect x="740" y="476" width="140" height="64" rx="8" /><text x="810" y="502">Airflow</text><text class="sub" x="810" y="522">jobs, watchdog</text></g>
+                        <g class="node"><rect x="20" y="590" width="140" height="56" rx="8" /><text x="90" y="613">Cloudflare tunnel</text><text class="sub" x="90" y="632">suntransit.live</text></g>
+                        <rect class="group" x="190" y="580" width="700" height="76" rx="10" />
+                        <g class="node"><rect x="205" y="594" width="210" height="48" rx="8" /><text x="310" y="614">Live map</text><text class="sub" x="310" y="632">React + MapLibre</text></g>
+                        <g class="node"><rect x="430" y="594" width="210" height="48" rx="8" /><text x="535" y="614">Analytics + weekly reports</text><text class="sub" x="535" y="632">71 agencies ranked</text></g>
+                        <g class="node hot"><rect x="655" y="594" width="220" height="48" rx="8" /><text x="765" y="614">Agentic dashboard</text><text class="sub" x="765" y="632">beta</text></g>
+                    </svg>
+                </div>
+                <figcaption>Everything runs in Docker Compose on one home server. The cloud does two jobs: the S3
+                    archive and the ETA model.</figcaption>
             </figure>
+            <ul>
+                <li><strong>Producer</strong> polls 85 live feeds, each with its own format and login, and
+                    publishes to one Kafka topic.</li>
+                <li><strong>Enricher</strong> (4 consumers) matches every bus to its trip and stop as it moves,
+                    rejects GPS noise, tracks detours and detects arrivals.</li>
+                <li><strong>Hourly lake</strong>: Spark writes bronze (every message) and silver (stop visits,
+                    trips, segment runs, feed health). Each hour can be rerun safely, and a manifest flags any gap.</li>
+                <li><strong>Daily gold</strong>: DuckDB builds delay, speed, bunching, detour and fleet tables for
+                    every agency in about 20 seconds, then loads Postgres.</li>
+            </ul>
+        </section>
+
+        <section id="datasets">
+            <h2>Datasets</h2>
+            <div class="item">
+                <h3>Analytics-ready lake</h3>
+                <p>Bronze keeps every message as sent. Silver holds stop visits, trips, segment runs, feed health
+                    and detour tracks. Gold holds daily tables for delay, speed, bunching, detours and fleet.</p>
+            </div>
+            <div class="item">
+                <h3>ETA prediction data</h3>
+                <p>Every stop-to-stop run of every bus: running time, dwell, scheduled time, delay gained and
+                    speed. This is what the ETA model trains on.</p>
+            </div>
+            <div class="item">
+                <h3>Congestion data</h3>
+                <p>Speed for each stretch between stops, hour by hour, against the same stretch at night, plus
+                    delay rolled up by area on Uber's H3 hexagons. A congestion model is designed but not trained
+                    yet.</p>
+            </div>
         </section>
 
         <section id="eta">
             <h2>ETA model</h2>
             <p>
-                Measuring delay after the fact is useful; predicting it is better. SunTransit forecasts how late a
-                vehicle will be at each upcoming stop, so the dashboard shows schedule-aware ETAs instead of raw
-                timetable times.
-            </p>
-            <p>
-                A LightGBM model is trained and served on AWS SageMaker. Every month a pipeline preprocesses
-                historical trips, trains a candidate, and promotes it only if it beats the current accuracy bar. It's
-                served from a scale-to-zero serverless endpoint that the API queries in the background.
+                Measuring delay after the fact is useful; predicting it is better. Since May 2026, SunTransit has
+                forecast how late a bus will be at its next stops, for Phoenix and Boston.
             </p>
             <ul>
                 <li>One call returns predicted delay for the next 1–15 stops of a trip.</li>
                 <li>Features: current delay, route, direction, stop position, hour, day of week.</li>
-                <li>Gated retraining: a new model ships only if it clears the threshold.</li>
-                <li>Serverless inference keeps prediction cheap between bursts.</li>
+                <li>A LightGBM model on SageMaker, retrained monthly. A new model ships only if it clears the
+                    error threshold.</li>
+                <li>Serverless inference, so an idle model costs nothing.</li>
             </ul>
             <dl class="facts facts-inline">
                 <div>
@@ -577,52 +919,166 @@
             </dl>
         </section>
 
+        <section id="agentic">
+            <h2>Agentic dashboard (beta)</h2>
+            <p>
+                Dashboards are hard on newcomers. The answer to a simple question, like why one route is late, is
+                usually spread over several tabs and reports, and you have to know where to look.
+            </p>
+            <p>
+                The agentic dashboard turns that around: you ask in plain words. The agent looks up the answer in
+                the same tables that power the dashboard and the weekly reports. It then opens a window with the
+                charts and tables that answer the question, and draws the routes and stops on the map.
+            </p>
+            <figure>
+                <div class="video">
+                    <video controls preload="metadata" playsinline poster="media/agentic-demo-poster.jpg">
+                        <source src="media/agentic-demo.mp4" type="video/mp4" />
+                        <track kind="captions" src="media/agentic-demo.vtt" srclang="en" label="English" />
+                    </video>
+                </div>
+                <figcaption><strong>Ask, and the map answers.</strong> A real session on the beta: "Why is route 50
+                    in Phoenix late?", then a follow-up in the same window. The agent's waiting time is sped up.</figcaption>
+            </figure>
+            <dl class="pairs">
+                <dt>Ask anything</dt>
+                <dd>Rankings, comparisons, "why" questions, or commands like "zoom to Tempe" or "only show trains".</dd>
+                <dt>Grounded</dt>
+                <dd>Charts and tables are built from the rows a lookup returned, and a headline figure must point at a result cell. The agent can't type a number of its own.</dd>
+                <dt>Follow-ups</dt>
+                <dd>Each window keeps its own conversation, so you can narrow or compare without starting over.</dd>
+                <dt>Any model</dt>
+                <dd>Models go through LiteLLM, so switching between DeepSeek and GLM is a setting, not code.</dd>
+            </dl>
+            <p class="note">The beta is invite-only. <a href="mailto:rishitoshs@gmail.com">Email me</a> for access.</p>
+        </section>
+
+        <section id="evals">
+            <h2>How the agent is tested</h2>
+            <p>
+                Before anything ships, the agent runs a benchmark of 59 questions written from real use: lookups,
+                rankings, comparisons, investigations, map commands and follow-ups. Each question runs 3 times,
+                and 13 of the questions were held out, never looked at while fixing, to check that gains carry
+                over.
+            </p>
+            <p>
+                Scoring is by rules on the outcome, with no LLM judge: what the window shows, what is drawn on the
+                map, which data was fetched, and whether every number traces back to a fetched result.
+                <em>pass^1</em> is the share of runs that pass; <em>pass^3</em> is the chance that all three runs
+                of a question pass.
+            </p>
+            <div class="table-scroll">
+                <table class="scores">
+                    <caption>Two designs × two models, final version (v2)</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Design · model</th>
+                            <th scope="col" class="num">First try<br /><small>pass^1</small></th>
+                            <th scope="col" class="num">All 3 runs<br /><small>pass^3</small></th>
+                            <th scope="col" class="num">Held out<br /><small>pass^1</small></th>
+                            <th scope="col" class="num">Map scenes<br /><small>pass^1</small></th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="shipped">
+                            <th scope="row">Multi-agent · DeepSeek <span class="tag">shipped</span></th>
+                            <td class="num"><span class="bar" style="--v: 62.7"></span>62.7%</td>
+                            <td class="num"><span class="bar" style="--v: 44.1"></span>44.1%</td>
+                            <td class="num"><span class="bar" style="--v: 64.1"></span>64.1%</td>
+                            <td class="num"><span class="bar" style="--v: 67"></span>67%</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Single agent · DeepSeek</th>
+                            <td class="num"><span class="bar" style="--v: 59.9"></span>59.9%</td>
+                            <td class="num"><span class="bar" style="--v: 49.2"></span>49.2%</td>
+                            <td class="num"><span class="bar" style="--v: 71.8"></span>71.8%</td>
+                            <td class="num"><span class="bar" style="--v: 11"></span>11%</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Multi-agent · GLM</th>
+                            <td class="num"><span class="bar" style="--v: 48"></span>48.0%</td>
+                            <td class="num"><span class="bar" style="--v: 33.9"></span>33.9%</td>
+                            <td class="num"><span class="bar" style="--v: 56.4"></span>56.4%</td>
+                            <td class="num"><span class="bar" style="--v: 67"></span>67%</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Single agent · GLM</th>
+                            <td class="num"><span class="bar" style="--v: 39.5"></span>39.5%</td>
+                            <td class="num"><span class="bar" style="--v: 30.5"></span>30.5%</td>
+                            <td class="num"><span class="bar" style="--v: 51.3"></span>51.3%</td>
+                            <td class="num"><span class="bar" style="--v: 22"></span>22%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p>
+                The multi-agent design on DeepSeek scored best on the first try and drew the right map scene six
+                times as often as a single agent. The single agent was more consistent across runs and did better
+                on the held-out questions. Since the map is the product, the multi-agent design shipped.
+            </p>
+            <dl class="facts facts-inline">
+                <div>
+                    <dt>22% → 44%</dt>
+                    <dd>shipped agent, all 3 runs passing, from the first version to v2</dd>
+                </div>
+                <div>
+                    <dt>+17 pts</dt>
+                    <dd>from tool and harness fixes alone (v0 to v1)</dd>
+                </div>
+                <div>
+                    <dt>+5 pts</dt>
+                    <dd>from short role prompts on top (v1 to v2)</dd>
+                </div>
+                <div>
+                    <dt>12</dt>
+                    <dd>setups compared: 2 designs × 2 models × 3 versions</dd>
+                </div>
+            </dl>
+        </section>
+
         <section id="visuals">
             <h2>Interface</h2>
             <figure>
-                <div class="video">
-                    <iframe src="https://www.youtube.com/embed/WqL5QKEByUs" title="SunTransit demo"
-                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                        allowfullscreen></iframe>
-                </div>
-                <figcaption><strong>Live tracking.</strong> Buses and trains moving through the network in real
-                    time.</figcaption>
+                <img src="shots/live-v2.jpg" alt="Live map of the United States with about 12,500 buses grouped by city" loading="lazy" />
+                <figcaption><strong>Live map.</strong> Every tracked bus in the country, grouped by city until you
+                    zoom in.</figcaption>
             </figure>
             <figure>
-                <img src="screenshot-stop-delay.png" alt="Stop and hex heatmap showing delay by area" />
-                <figcaption><strong>Stops + hex heatmap.</strong> Delay by stop and by H3 hex, so problem areas
-                    stand out.</figcaption>
+                <img src="shots/analytics.jpg" alt="Phoenix service analytics: wait, frequency, on-time, delivered and bunched cards" loading="lazy" />
+                <figcaption><strong>Analytics.</strong> How riders experience service in a city: extra wait,
+                    frequency, on-time share, trips delivered and bunching, with the worst routes.</figcaption>
             </figure>
             <figure>
-                <img src="screenshot-analytics.png"
-                    alt="Analytics dashboard showing system on-time trends and route performance" />
-                <figcaption><strong>Analytics.</strong> System-wide on-time trends, delay by hour of day, and routes
-                    ranked worst-first.</figcaption>
+                <img src="shots/reliability.jpg" alt="Weekly US transit reliability report with best and worst agencies" loading="lazy" />
+                <figcaption><strong>Weekly reliability report.</strong> 71 agencies ranked on the same measures,
+                    rebuilt from live data every day.</figcaption>
             </figure>
             <figure>
-                <img src="screenshot-spark.png" alt="Spark Master UI showing live cluster with running and completed jobs" />
-                <figcaption><strong>Spark cluster.</strong> Live workers running the streaming Kafka→Redis jobs, plus
-                    completed hourly batch delay jobs.</figcaption>
+                <img src="shots/agency.jpg" alt="Valley Metro weekly report card showing 80% of arrivals on time" loading="lazy" />
+                <figcaption><strong>Agency report card.</strong> One page per agency, with its rank among all US
+                    agencies tracked.</figcaption>
             </figure>
         </section>
 
-        <section id="dataset">
-            <h2>Outputs</h2>
-            <div class="item">
-                <h3>Dataset</h3>
-                <p>
-                    A historical record of how each trip actually ran against its schedule. This is the part most
-                    useful for reliability studies.
-                </p>
-            </div>
-            <div class="item">
-                <h3>Dashboard</h3>
-                <p>Live vehicle positions and on-time performance, readable by operators and riders alike.</p>
-            </div>
-            <div class="item">
-                <h3>ETA model</h3>
-                <p>Turns the historical dataset into forward-looking arrival predictions, served from SageMaker.</p>
-            </div>
+        <section id="hurdles">
+            <h2>Hurdles from the first year</h2>
+            <dl class="pairs">
+                <dt>Silent data loss</dt>
+                <dd>A stack restart reset Kafka's offsets, and the hourly job failed for five days while the daily
+                    job logged success. Now every hour writes a manifest that flags gaps and checks row counts.</dd>
+                <dt>Feeds vs timetable</dt>
+                <dd>Live stop numbers were offset from the schedule on 273 of 456 Phoenix buses, so ETAs started
+                    several stops late. Fix: match on stop id, never stop order.</dd>
+                <dt>No "arrived" signal</dt>
+                <dd>Many agencies send only GPS. Arrivals are inferred from the track (about 41% of events) and
+                    flagged as estimates.</dd>
+                <dt>Phantom detours</dt>
+                <dd>Detours were overcounted 5 to 20 times by deadhead trips and terminal loops. Valley Metro went
+                    from 949 to 203 a day after the fix.</dd>
+                <dt>2 agencies to 85</dt>
+                <dd>One Spark streaming job per agency didn't scale. v2 moved live work to a light Python enricher
+                    and kept Spark for the hourly batch.</dd>
+            </dl>
         </section>
 
         <section>
@@ -636,7 +1092,8 @@
 
         <section>
             <h2>Stack</h2>
-            <p>Python · Kafka · Spark · AWS SageMaker · Docker · Linux · Jupyter</p>
+            <p>Python · Kafka · Spark · DuckDB · Airflow · Redis · PostgreSQL · FastAPI · React · MapLibre ·
+                LangGraph · LiteLLM · AWS SageMaker · Docker · Cloudflare</p>
         </section>
 
         <footer>

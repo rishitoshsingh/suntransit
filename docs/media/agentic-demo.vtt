@@ -1,0 +1,34 @@
+WEBVTT
+
+00:00:00.151 --> 00:00:07.390
+This is SunTransit. Every dot is a live bus, about twelve thousand of them, from eighty-five transit agencies across the country.
+
+00:00:09.512 --> 00:00:13.442
+Normal dashboards make you dig through reports. Here, you just ask.
+
+00:00:14.557 --> 00:00:16.914
+Tell the map where to go, and it flies there.
+
+00:00:21.096 --> 00:00:24.771
+Now a real question. Why is route fifty in Phoenix running late?
+
+00:00:29.394 --> 00:00:36.006
+The agent goes to work. It looks up the route, hunts for slow segments, checks for detours, and measures lateness hour by hour.
+
+00:00:38.557 --> 00:00:42.697
+And here's the answer. A headline, charts, and the route drawn right on the map.
+
+00:00:43.076 --> 00:00:47.395
+Every number on screen comes straight from the data, not from the model's imagination.
+
+00:00:50.700 --> 00:00:54.340
+Want more? Follow up in the same window, and it keeps the context.
+
+00:01:00.032 --> 00:01:02.621
+Same conversation, new view, no digging.
+
+00:01:09.005 --> 00:01:22.642
+Before shipping, two designs were tested on fifty-nine questions, three runs each. This multi-agent version passed sixty-three percent on the first try, and drew the right map scene sixty-seven percent of the time, against eleven for a single agent.
+
+00:01:24.242 --> 00:01:29.252
+Ask in plain words, get answers grounded in real data. SunTransit, now in beta.
