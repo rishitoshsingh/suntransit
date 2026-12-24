@@ -1,43 +1,43 @@
 WEBVTT
 
-00:00:00.250 --> 00:00:13.210
+00:00:00.250 --> 00:00:13.370
 Hey there! This is SunTransit, a project I created. Every dot here is a bus reporting where it is right now, across eighty-five transit agencies. And instead of clicking through reports, you can simply ask.
 
-00:00:15.983 --> 00:00:21.263
+00:00:15.983 --> 00:00:21.423
 It takes commands, too. I'll say zoom to Phoenix, and the map flies right there.
 
-00:00:22.750 --> 00:00:31.790
+00:00:22.750 --> 00:00:31.870
 Here's every bus in Phoenix, live, each with a short trail of where it's been. Now a real question: why is route fifty running late?
 
-00:00:32.617 --> 00:00:43.817
+00:00:32.650 --> 00:00:43.930
 While it works, the status line shows each step: looking up the route, measuring where it gains delay, segment by segment and stop by stop, then putting the answer together.
 
-00:00:44.617 --> 00:00:54.617
+00:00:44.717 --> 00:00:54.957
 The answer lands in its own window. Route fifty runs late mostly in the evening peak, when a few slow stretches of Camelback Road add several minutes to each trip.
 
-00:00:55.417 --> 00:01:02.137
+00:00:55.750 --> 00:01:02.550
 Scrolling down, there's the detail behind it: the slowest stretches, and the days detours got in the way.
 
-00:01:02.950 --> 00:01:07.750
+00:01:03.350 --> 00:01:08.150
 I can follow up right in the same window, and it already knows I mean route fifty.
 
-00:01:09.750 --> 00:01:17.590
+00:01:10.150 --> 00:01:18.070
 Now the route is drawn stretch by stretch, colored by how much delay each one adds. The trouble spots jump right out.
 
-00:01:18.483 --> 00:01:23.123
+00:01:18.883 --> 00:01:23.363
 Let's switch cities. Which Boston bus routes ran the latest this week?
 
-00:01:23.917 --> 00:01:33.277
+00:01:24.150 --> 00:01:33.510
 Nothing on screen says Boston yet, and it doesn't need to. It works out the city from the question, measures every route there, and gets the map ready to move.
 
-00:01:34.083 --> 00:01:44.403
+00:01:34.317 --> 00:01:44.637
 And off it goes, across the country. Route four twenty-eight ran the latest this week, about thirteen minutes behind on average, and every route is colored by its delay.
 
-00:01:46.050 --> 00:01:54.610
+00:01:46.283 --> 00:01:54.683
 I'll move the window out of the way and zoom in. Now I can follow route four twenty-eight street by street, with its delay right there on hover.
 
-00:01:55.417 --> 00:02:02.777
+00:01:55.483 --> 00:02:03.003
 Each window remembers its own map. When I click back on Phoenix, the map flies back to route fifty, just as I left it.
 
-00:02:05.150 --> 00:02:15.790
+00:02:05.217 --> 00:02:16.017
 That's SunTransit, live at suntransit dot live. The agentic dashboard is in beta, and access is limited for now, so reach out if you'd like to try it. Thanks for watching!
