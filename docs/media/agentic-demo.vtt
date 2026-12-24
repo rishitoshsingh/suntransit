@@ -1,46 +1,43 @@
 WEBVTT
 
-00:00:00.151 --> 00:00:10.414
-Hey there! This is SunTransit. Every little dot you see is a live bus, up to twelve thousand of them at peak, from eighty-five transit agencies across the US.
+00:00:00.250 --> 00:00:14.321
+Hey there! This is SunTransit's live map. Every dot is a bus reporting where it is right now, grouped by city when you're zoomed out, across eighty-five transit agencies. And instead of clicking through reports, you can simply ask.
 
-00:00:10.714 --> 00:00:17.402
-I built it because transit data is usually buried deep in reports. So instead, let's just ask it things.
+00:00:15.983 --> 00:00:20.581
+It takes commands, too. Zoom to Phoenix, and the map flies right there.
 
-00:00:17.702 --> 00:00:19.745
-First, let's head over to Phoenix.
+00:00:22.750 --> 00:00:31.527
+Here's every bus in Phoenix, live, each with a short trail of where it's been. Now a real question: why is route fifty running late?
 
-00:00:22.650 --> 00:00:27.573
-Okay, here's one I've always wondered about. Why is route fifty in Phoenix running late?
+00:00:32.617 --> 00:00:45.945
+Behind the scenes, it's working through the data. The status line shows each step: looking up the route, measuring where it gains delay, segment by segment and stop by stop, then putting the answer together.
 
-00:00:32.978 --> 00:00:42.638
-While it thinks, it's actually digging in. It looks up the route, checks for slow stretches and detours, and measures how late it runs, hour by hour.
+00:00:46.750 --> 00:00:56.131
+The answer lands in its own window. Route fifty runs late mostly in the evening peak, when a few slow stretches of Camelback Road add several minutes to each trip.
 
-00:00:48.820 --> 00:00:53.789
-And here we go! A short answer, a few charts, and the route right there on the map.
+00:00:56.917 --> 00:01:03.186
+Scroll down for the detail behind it: the slowest stretches, and the days detours got in the way.
 
-00:00:54.597 --> 00:00:58.683
-Every number you see comes straight from the data. Nothing made up.
+00:01:03.983 --> 00:01:07.838
+Follow-ups stay in the same window, so it already knows we mean route fifty.
 
-00:01:00.730 --> 00:01:04.956
-Curious about more? You can just follow up, right in the same window.
+00:01:11.150 --> 00:01:18.116
+Now the route is drawn stretch by stretch, colored by how much delay each one adds. The trouble spots jump right out.
 
-00:01:10.515 --> 00:01:13.487
-Same conversation. It remembers what we asked.
+00:01:19.883 --> 00:01:24.342
+Let's switch cities. Which Boston bus routes ran the latest this week?
 
-00:01:16.617 --> 00:01:21.214
-Now let's try a different city. Which bus routes in Boston ran the latest this week?
+00:01:25.150 --> 00:01:35.645
+Nothing on screen says Boston yet, and it doesn't need to. It works out the city from the question, measures delay and late arrivals for every route there, and gets the map ready to move.
 
-00:01:21.540 --> 00:01:27.484
-Boston's on the other side of the country, so it grabs Boston's numbers and flies the map over there, all by itself.
+00:01:36.450 --> 00:01:46.574
+And off it goes, across the country. Route four twenty-eight ran the latest this week, about thirteen minutes behind on average, and every route is colored by its delay.
 
-00:01:33.898 --> 00:01:37.752
-There it is. Every route, drawn and colored by how late it ran.
+00:01:48.417 --> 00:01:57.844
+Windows move out of the way. Zoom in, and you can follow route four twenty-eight street by street, with its delay right there on hover.
 
-00:01:39.478 --> 00:01:44.261
-I'll slide this window out of the way and zoom in. Now you can see it right on the streets.
+00:01:58.650 --> 00:02:06.173
+Each window remembers its own map. Click the Phoenix window, and the map flies back to route fifty, just as we left it.
 
-00:01:47.461 --> 00:01:53.452
-And each window remembers its own map. Click back on Phoenix, and we're right back on route fifty.
-
-00:01:57.629 --> 00:02:08.032
-That's SunTransit! Check it out at suntransit dot live. The agentic dashboard is still in beta, so access is limited for now, but just reach out if you'd like to try it. Thanks for watching!
+00:02:08.383 --> 00:02:19.065
+That's SunTransit, live at suntransit dot live. The agentic dashboard is in beta, and access is limited for now, so reach out if you'd like to try it. Thanks for watching!
