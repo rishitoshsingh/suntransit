@@ -21,23 +21,23 @@ Scrolling down, there's the detail behind it: the slowest stretches, and the day
 00:01:02.950 --> 00:01:07.750
 I can follow up right in the same window, and it already knows I mean route fifty.
 
-00:01:11.050 --> 00:01:18.890
+00:01:09.750 --> 00:01:17.590
 Now the route is drawn stretch by stretch, colored by how much delay each one adds. The trouble spots jump right out.
 
-00:01:19.783 --> 00:01:24.423
+00:01:18.483 --> 00:01:23.123
 Let's switch cities. Which Boston bus routes ran the latest this week?
 
-00:01:25.217 --> 00:01:34.577
+00:01:23.917 --> 00:01:33.277
 Nothing on screen says Boston yet, and it doesn't need to. It works out the city from the question, measures every route there, and gets the map ready to move.
 
-00:01:35.383 --> 00:01:45.703
+00:01:34.083 --> 00:01:44.403
 And off it goes, across the country. Route four twenty-eight ran the latest this week, about thirteen minutes behind on average, and every route is colored by its delay.
 
-00:01:47.350 --> 00:01:55.910
+00:01:46.050 --> 00:01:54.610
 I'll move the window out of the way and zoom in. Now I can follow route four twenty-eight street by street, with its delay right there on hover.
 
-00:01:56.717 --> 00:02:04.077
+00:01:55.417 --> 00:02:02.777
 Each window remembers its own map. When I click back on Phoenix, the map flies back to route fifty, just as I left it.
 
-00:02:06.450 --> 00:02:17.090
+00:02:05.150 --> 00:02:15.790
 That's SunTransit, live at suntransit dot live. The agentic dashboard is in beta, and access is limited for now, so reach out if you'd like to try it. Thanks for watching!
