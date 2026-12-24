@@ -1,31 +1,46 @@
 WEBVTT
 
-00:00:00.151 --> 00:00:08.464
-This is SunTransit. Every dot is a live bus, about twelve thousand of them, from eighty-five transit agencies across the country.
+00:00:00.151 --> 00:00:10.414
+Hey there! This is SunTransit. Every little dot you see is a live bus, up to twelve thousand of them at peak, from eighty-five transit agencies across the US.
 
-00:00:09.512 --> 00:00:13.692
-Normal dashboards make you dig through reports. Here, you just ask.
+00:00:10.714 --> 00:00:17.402
+I built it because transit data is usually buried deep in reports. So instead, let's just ask it things.
 
-00:00:14.557 --> 00:00:16.925
-Tell the map where to go, and it flies there.
+00:00:17.702 --> 00:00:19.745
+First, let's head over to Phoenix.
 
-00:00:21.096 --> 00:00:24.625
-Now a real question. Why is route fifty in Phoenix running late?
+00:00:22.650 --> 00:00:27.573
+Okay, here's one I've always wondered about. Why is route fifty in Phoenix running late?
 
-00:00:29.394 --> 00:00:36.360
-The agent goes to work. It looks up the route, hunts for slow segments, checks for detours, and measures lateness hour by hour.
+00:00:32.978 --> 00:00:42.638
+While it thinks, it's actually digging in. It looks up the route, checks for slow stretches and detours, and measures how late it runs, hour by hour.
 
-00:00:38.911 --> 00:00:44.344
-And here's the answer. A headline, charts, and the route drawn right on the map.
+00:00:48.820 --> 00:00:53.789
+And here we go! A short answer, a few charts, and the route right there on the map.
 
-00:00:44.644 --> 00:00:49.196
-Every number on screen comes straight from the data, not from the model's imagination.
+00:00:54.597 --> 00:00:58.683
+Every number you see comes straight from the data. Nothing made up.
 
-00:00:51.054 --> 00:00:55.187
-Want more? Follow up in the same window, and it keeps the context.
+00:01:00.730 --> 00:01:04.956
+Curious about more? You can just follow up, right in the same window.
 
-00:01:00.386 --> 00:01:02.847
-Same conversation, new view, no digging.
+00:01:10.515 --> 00:01:13.487
+Same conversation. It remembers what we asked.
 
-00:01:09.159 --> 00:01:14.685
-Ask in plain words, get answers grounded in real data. SunTransit, now in beta.
+00:01:16.617 --> 00:01:21.214
+Now let's try a different city. Which bus routes in Boston ran the latest this week?
+
+00:01:21.540 --> 00:01:27.484
+Boston's on the other side of the country, so it grabs Boston's numbers and flies the map over there, all by itself.
+
+00:01:33.898 --> 00:01:37.752
+There it is. Every route, drawn and colored by how late it ran.
+
+00:01:39.478 --> 00:01:44.261
+I'll slide this window out of the way and zoom in. Now you can see it right on the streets.
+
+00:01:47.461 --> 00:01:53.452
+And each window remembers its own map. Click back on Phoenix, and we're right back on route fifty.
+
+00:01:57.629 --> 00:02:08.032
+That's SunTransit! Check it out at suntransit dot live. The agentic dashboard is still in beta, so access is limited for now, but just reach out if you'd like to try it. Thanks for watching!
