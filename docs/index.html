@@ -970,7 +970,7 @@
             </p>
             <div class="table-scroll">
                 <table class="scores">
-                    <caption>Two designs × two models, final version (v2)</caption>
+                    <caption>Two designs × two models, final version (v2). Scores as of Dec 23, after fixing a grader bug that counted clock times as invented numbers.</caption>
                     <thead>
                         <tr>
                             <th scope="col">Design · model</th>
@@ -990,15 +990,15 @@
                         </tr>
                         <tr>
                             <th scope="row">Single agent · DeepSeek</th>
-                            <td class="num"><span class="bar" style="--v: 59.9"></span>59.9%</td>
-                            <td class="num"><span class="bar" style="--v: 49.2"></span>49.2%</td>
+                            <td class="num"><span class="bar" style="--v: 61.6"></span>61.6%</td>
+                            <td class="num"><span class="bar" style="--v: 50.8"></span>50.8%</td>
                             <td class="num"><span class="bar" style="--v: 71.8"></span>71.8%</td>
-                            <td class="num"><span class="bar" style="--v: 11"></span>11%</td>
+                            <td class="num"><span class="bar" style="--v: 44"></span>44%</td>
                         </tr>
                         <tr>
                             <th scope="row">Multi-agent · GLM</th>
-                            <td class="num"><span class="bar" style="--v: 48"></span>48.0%</td>
-                            <td class="num"><span class="bar" style="--v: 33.9"></span>33.9%</td>
+                            <td class="num"><span class="bar" style="--v: 48.6"></span>48.6%</td>
+                            <td class="num"><span class="bar" style="--v: 35.6"></span>35.6%</td>
                             <td class="num"><span class="bar" style="--v: 56.4"></span>56.4%</td>
                             <td class="num"><span class="bar" style="--v: 67"></span>67%</td>
                         </tr>
@@ -1013,17 +1013,17 @@
                 </table>
             </div>
             <p>
-                The multi-agent design on DeepSeek scored best on the first try and drew the right map scene six
-                times as often as a single agent. The single agent was more consistent across runs and did better
+                The multi-agent design on DeepSeek scored best on the first try and drew the right map scene more
+                often than a single agent (67% vs 44%). The single agent was more consistent across runs and did better
                 on the held-out questions. Since the map is the product, the multi-agent design shipped.
             </p>
             <dl class="facts facts-inline">
                 <div>
-                    <dt>22% → 44%</dt>
+                    <dt>24% → 44%</dt>
                     <dd>shipped agent, all 3 runs passing, from the first version to v2</dd>
                 </div>
                 <div>
-                    <dt>+17 pts</dt>
+                    <dt>+15 pts</dt>
                     <dd>from tool and harness fixes alone (v0 to v1)</dd>
                 </div>
                 <div>
